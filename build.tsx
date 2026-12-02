@@ -5,8 +5,9 @@ import { prerender } from "react-dom/static";
 import { exec } from "tinyexec";
 
 import Html from "./src/components/Html.tsx";
+import { generateStatichostHeaders } from "./src/generateHeaders.ts";
 import { generateRoutes } from "./src/generateRoutes.ts";
-import { emitSitemap } from "./src/sitemap.ts";
+import { generateSitemap } from "./src/generateSitemap.ts";
 
 const OUTDIR = "./public";
 
@@ -34,5 +35,20 @@ await Promise.all([
     await fs.writeFile(destination, await response.bytes());
     buildFiles.push(destination);
   }),
-  emitSitemap(),
+  generateSitemap(),
+  generateStatichostHeaders(),
 ]);
+
+/** Using `node --watch` */
+if (process.env.WATCH_REPORT_DEPENDENCIES === "1") {
+  const { createServer } = await import("node:http");
+  const serve = (await import("serve-handler")).default;
+
+  createServer((request, response) => {
+    void serve(request, response, {
+      public: "public",
+    });
+  }).listen(3000, () => {
+    console.log("🌐 Serving at http://localhost:3000");
+  });
+}

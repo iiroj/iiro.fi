@@ -12,7 +12,7 @@ const intl = new Intl.DateTimeFormat("sv-SE", {
   year: "numeric",
 });
 
-export const emitSitemap = async () => {
+export const generateSitemap = async () => {
   const sitemapFile = path.join(import.meta.dirname, "../public/sitemap.xml");
   const lastmod = intl.format(Date.now());
 
