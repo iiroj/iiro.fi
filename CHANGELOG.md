@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [34.36.0](https://github.com///compare/v34.35.0...v34.36.0) (2026-12-02)
+
+### Features
+
+- remove Cloudflare deployment ([567f5a6](https://github.com///commit/567f5a693343358c918d0cb57c6cea1f97a57521))
+- restore Statichost.eu deployment ([aaf8314](https://github.com///commit/aaf83140a9a1be1a2d3805415e9821e44e965d85))
+
+### Bug Fixes
+
+- tighten security headers ([a3fafe5](https://github.com///commit/a3fafe5ca35614e0db6a235d916fb52bb9030ff3))
+
 ## [34.35.0](https://github.com///compare/v34.34.2...v34.35.0) (2026-10-14)
 
 ### Features
