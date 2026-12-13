@@ -21,22 +21,22 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@types/serve-handler": "6.1.4",
-    "commit-and-tag-version": "13.5.0",
+    "commit-and-tag-version": "13.6.0",
     "husky": "9.1.7",
     "lint-staged.sh": "0.6.9",
-    "oxc-transform": "0.161.0",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
+    "oxc-transform": "0.162.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "schema-dts": "2.1.0",
     "serve-handler": "6.1.8",
-    "tinyexec": "1.4.0"
+    "tinyexec": "1.5.1"
   },
   "devEngines": {
     "packageManager": {
